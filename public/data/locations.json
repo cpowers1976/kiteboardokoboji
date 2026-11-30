@@ -29658,5 +29658,28 @@
     "countryCode": "IN",
     "updated": "2022-03-05",
     "parent": "india"
+  },
+  {
+    "slug": "zurich",
+    "name": "Zurich",
+    "region": "Switzerland",
+    "kicker": "ZURICH",
+    "cover": "assets/zurich-01.webp",
+    "photos": [
+      {
+        "src": "assets/zurich-01.webp",
+        "alt": "At Zurich Airport, Swiss jets on the apron",
+        "class": "",
+        "kind": "photo",
+        "visit": "November 2026",
+        "gps": [
+          47.45056,
+          8.56222
+        ]
+      }
+    ],
+    "flagAsset": "assets/flags/ch.svg",
+    "countryCode": "CH",
+    "updated": "2026-11-30"
   }
 ]
