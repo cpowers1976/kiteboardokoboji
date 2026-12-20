@@ -5270,6 +5270,30 @@
     "updated": "2017-04-08"
   },
   {
+    "slug": "chennai",
+    "name": "Chennai",
+    "region": "Tamil Nadu, India",
+    "kicker": "INDIA",
+    "cover": "assets/chennai-dec-2026-01.webp",
+    "flagAsset": "assets/flags/in.png",
+    "countryCode": "IN",
+    "parent": "india",
+    "updated": "2026-12-01",
+    "map": [
+      13.1147,
+      80.1098
+    ],
+    "photos": [
+      {
+        "src": "assets/chennai-dec-2026-01.webp",
+        "alt": "At the office in Avadi, Chennai",
+        "class": "",
+        "kind": "photo",
+        "visit": "December 2026 · Avadi"
+      }
+    ]
+  },
+  {
     "slug": "chicago",
     "name": "Chicago",
     "region": "Illinois, USA",
