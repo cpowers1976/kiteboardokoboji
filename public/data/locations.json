@@ -1357,6 +1357,55 @@
         "class": "wide",
         "kind": "photo",
         "visit": "January 2024"
+      },
+      {
+        "src": "assets/argentina-2012-01.webp",
+        "alt": "Puerto Madero on a clear day",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-02.webp",
+        "alt": "Walking the docks at Puerto Madero",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-03.webp",
+        "alt": "The Obelisco at night",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-04.webp",
+        "alt": "Metropolitan Cathedral on Plaza de Mayo",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-05.webp",
+        "alt": "Malvinas memorial guards, Plaza San Martín",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-06.webp",
+        "alt": "A dog waiting at the butcher counter",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
+      },
+      {
+        "src": "assets/argentina-2012-07.webp",
+        "alt": "Steak and Malbec",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012 · Buenos Aires"
       }
     ],
     "flagAsset": "assets/flags/ar.svg",
@@ -5086,6 +5135,163 @@
           -33.91946,
           18.41964
         ]
+      },
+      {
+        "src": "assets/cape-town-2014-01.webp",
+        "alt": "Kites at Bloubergstrand with Table Mountain across the bay",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "February 2014",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/cape-town-2014-02.webp",
+        "alt": "Table Mountain in the yellow frame",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-03.webp",
+        "alt": "Table Mountain at sunset",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-04.webp",
+        "alt": "Table Mountain from the V&A Waterfront",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-05.webp",
+        "alt": "A seal swimming in the harbour",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-06.webp",
+        "alt": "Cape Dutch gables",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-07.webp",
+        "alt": "Beach on the way to Cape Point",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-08.webp",
+        "alt": "Sea mist on the beach",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-09.webp",
+        "alt": "Cliffs along the peninsula",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-10.webp",
+        "alt": "Tidal pool on the Atlantic side",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-11.webp",
+        "alt": "Baboon on the road",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-12.webp",
+        "alt": "Ostrich by the road",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-13.webp",
+        "alt": "At the Cape of Good Hope",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-14.webp",
+        "alt": "Cape of Good Hope from above",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-15.webp",
+        "alt": "Rocky shore at the Cape",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-16.webp",
+        "alt": "Dias Beach from the cliffs",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-17.webp",
+        "alt": "Panorama from Cape Point",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-18.webp",
+        "alt": "Cape Point lighthouse",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-19.webp",
+        "alt": "Cliffs at Cape Point",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-20.webp",
+        "alt": "False Bay coastline",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-21.webp",
+        "alt": "Penguins at Boulders Beach",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-town-2014-22.webp",
+        "alt": "African penguin on the sand",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
       }
     ],
     "flagAsset": "assets/flags/za.png",
@@ -11901,6 +12107,117 @@
         ]
       },
       {
+        "src": "assets/igl-kite-2012-01.webp",
+        "alt": "Carving hard on Big Spirit",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-02.webp",
+        "alt": "Riding through the chop",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-03.webp",
+        "alt": "Getting air",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-04.webp",
+        "alt": "Hang time",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-05.webp",
+        "alt": "Kites on a windy day",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-06.webp",
+        "alt": "Kiting off the point",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-07.webp",
+        "alt": "Wind turbines on the far shore",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-08.webp",
+        "alt": "Kite over the lake",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-kite-2012-09.webp",
+        "alt": "Landing a kite on the beach",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2012 · Kiteboarding on Big Spirit",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/igl-wind-2010-01.webp",
+        "alt": "Wrecked docks after the windstorm",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "July 2010 · After the windstorm"
+      },
+      {
+        "src": "assets/igl-wind-2010-02.webp",
+        "alt": "World's most useless dock",
+        "class": "",
+        "kind": "photo",
+        "visit": "July 2010 · After the windstorm"
+      },
+      {
+        "src": "assets/igl-wind-2010-03.webp",
+        "alt": "Storm cleanup by the road",
+        "class": "",
+        "kind": "photo",
+        "visit": "July 2010 · After the windstorm"
+      },
+      {
         "src": "assets/igl-home-b-01.webp",
         "alt": "Waterskiing behind the boat",
         "class": "wide",
@@ -13875,6 +14192,90 @@
           -26.03982,
           27.6903
         ]
+      },
+      {
+        "src": "assets/johannesburg-2014-01.webp",
+        "alt": "White lions resting on the track",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-02.webp",
+        "alt": "White lions in the shade",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-03.webp",
+        "alt": "White lion cubs and a young leopard",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-04.webp",
+        "alt": "Secretary bird",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-05.webp",
+        "alt": "Rhino grazing",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-06.webp",
+        "alt": "Gemsbok in the grass",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-07.webp",
+        "alt": "Herd on the plains",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-08.webp",
+        "alt": "Giraffe and swans",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-09.webp",
+        "alt": "Ostrich",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-10.webp",
+        "alt": "Cattle on the highveld",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-11.webp",
+        "alt": "Resort pool and grotto",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/johannesburg-2014-12.webp",
+        "alt": "Fountain show at night",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
       }
     ],
     "flagAsset": "assets/flags/za.png",
@@ -16152,10 +16553,53 @@
     "cover": "assets/montevideo-01.webp",
     "photos": [
       {
+        "src": "assets/montevideo-2012-01.webp",
+        "alt": "Palacio Salvo over Plaza Independencia",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
+        "src": "assets/montevideo-2012-02.webp",
+        "alt": "At the grill in the Mercado del Puerto",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
+        "src": "assets/montevideo-2012-03.webp",
+        "alt": "Meat and sausages on the parrilla",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
+        "src": "assets/montevideo-2012-04.webp",
+        "alt": "Grill counters in the Mercado del Puerto",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
+        "src": "assets/montevideo-2012-05.webp",
+        "alt": "Live music at lunch",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
+        "src": "assets/montevideo-2012-06.webp",
+        "alt": "The Buquebus ferry across the Río de la Plata",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2012"
+      },
+      {
         "src": "assets/montevideo-01.webp",
         "alt": "Montevideo travel archive",
         "class": "wide",
-        "kind": "photo"
+        "kind": "photo",
+        "visit": "Earlier photos"
       }
     ],
     "flagAsset": "assets/flags/uy.png",
@@ -21898,6 +22342,146 @@
         "visit": "February 2016"
       },
       {
+        "src": "assets/thailand-2014-01.webp",
+        "alt": "Longtail boat on the Chao Phraya",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-02.webp",
+        "alt": "Grand Palace from the street",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-03.webp",
+        "alt": "Boats at the pier",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-04.webp",
+        "alt": "Houses along the khlong",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-05.webp",
+        "alt": "Temple on the canal",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-06.webp",
+        "alt": "Stilt house on the water",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-07.webp",
+        "alt": "Canal traffic",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-08.webp",
+        "alt": "Temple by the water",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-09.webp",
+        "alt": "Riverside homes",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-10.webp",
+        "alt": "River view",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-11.webp",
+        "alt": "Under the bridge",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-12.webp",
+        "alt": "Sepak takraw: volleyball with no hands",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2014-13.webp",
+        "alt": "Spray off the longtail",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2014 · Longtail boat on the khlongs"
+      },
+      {
+        "src": "assets/thailand-2013-01.webp",
+        "alt": "The rooftop bar at Lebua",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-02.webp",
+        "alt": "Chao Phraya River from above",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-03.webp",
+        "alt": "Neon on Yaowarat Road, Chinatown",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-04.webp",
+        "alt": "Chinatown night market",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-05.webp",
+        "alt": "Chinese temple in Chinatown",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-06.webp",
+        "alt": "Wat Traimit at night",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/thailand-2013-07.webp",
+        "alt": "Travel by tuk-tuk",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
         "src": "assets/thailand-03.webp",
         "alt": "Thailand travel archive",
         "class": "",
@@ -23103,6 +23687,34 @@
         "class": "wide",
         "kind": "photo",
         "visit": "September 2014"
+      },
+      {
+        "src": "assets/beijing-2013-01.webp",
+        "alt": "Tiananmen Gate across the square",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/beijing-2013-02.webp",
+        "alt": "National Museum of China",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/beijing-2013-03.webp",
+        "alt": "Zhengyangmen gate",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/beijing-2013-04.webp",
+        "alt": "Typical Beijing haze",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
       }
     ],
     "flagAsset": "assets/flags/cn.png",
@@ -25587,6 +26199,76 @@
     "kicker": "NEW YORK, NEW YORK",
     "cover": "assets/new-york-01.webp",
     "photos": [
+      {
+        "src": "assets/new-york-2015-01.webp",
+        "alt": "Memorial pool and names",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-02.webp",
+        "alt": "Flowers on the names",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-03.webp",
+        "alt": "\"No day shall erase you from the memory of time\"",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-04.webp",
+        "alt": "Slurry wall and the Last Column",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-05.webp",
+        "alt": "The Last Column",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-06.webp",
+        "alt": "The Survivors' Stairs",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-07.webp",
+        "alt": "Twisted steel from the towers",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-08.webp",
+        "alt": "Ladder 3",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-09.webp",
+        "alt": "Foundation Hall",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
+      {
+        "src": "assets/new-york-2015-10.webp",
+        "alt": "Gate 17 at Newark, where United 93 departed",
+        "class": "",
+        "kind": "photo",
+        "visit": "September 2015 · 9/11 Memorial & Museum"
+      },
       {
         "src": "assets/new-york-01.webp",
         "alt": "Central Park from Top of the Rock",
@@ -29804,5 +30486,197 @@
     "flagAsset": "assets/flags/ch.svg",
     "countryCode": "CH",
     "updated": "2026-11-30"
+  },
+  {
+    "slug": "kwazulu-natal",
+    "name": "KwaZulu-Natal",
+    "region": "Durban and the coast, South Africa",
+    "kicker": "KWAZULU-NATAL",
+    "cover": "assets/kzn-2013-01.webp",
+    "flagAsset": "assets/flags/za.png",
+    "countryCode": "ZA",
+    "updated": "2013-08-31",
+    "map": [
+      -29.8587,
+      31.0218
+    ],
+    "photos": [
+      {
+        "src": "assets/kzn-2013-01.webp",
+        "alt": "Beach and boardwalk on the KwaZulu-Natal coast",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-02.webp",
+        "alt": "Rocks and sand below the cliffs",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-03.webp",
+        "alt": "Tide pools at low tide",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-04.webp",
+        "alt": "Surf on the rocks at dawn",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-05.webp",
+        "alt": "Water running over the rock shelf",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-06.webp",
+        "alt": "Layered sandstone on the shore",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-07.webp",
+        "alt": "Out on the rocks",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-08.webp",
+        "alt": "Kites set up on the beach",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/kzn-2013-09.webp",
+        "alt": "Kiting the lagoon",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/kzn-2013-10.webp",
+        "alt": "Looking out over the Indian Ocean",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-11.webp",
+        "alt": "Zebra in the dry season",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-12.webp",
+        "alt": "Zebras grazing",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-13.webp",
+        "alt": "Tiger at a wildlife sanctuary",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-14.webp",
+        "alt": "Tiger up close through the fence",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-15.webp",
+        "alt": "Open grassland",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-16.webp",
+        "alt": "On the road inland",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-17.webp",
+        "alt": "Prawns and a cold Castle",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-18.webp",
+        "alt": "Durban beachfront",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      },
+      {
+        "src": "assets/kzn-2013-19.webp",
+        "alt": "Surfers at Durban",
+        "class": "",
+        "kind": "photo",
+        "visit": "August 2013"
+      }
+    ]
+  },
+  {
+    "slug": "macau",
+    "name": "Macau",
+    "region": "Macau, China",
+    "kicker": "MACAU",
+    "cover": "assets/macau-2013-01.webp",
+    "flagAsset": "assets/flags/mo.svg",
+    "countryCode": "MO",
+    "updated": "2013-03-06",
+    "map": [
+      22.1987,
+      113.5439
+    ],
+    "photos": [
+      {
+        "src": "assets/macau-2013-01.webp",
+        "alt": "Grand Lisboa and the casinos",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/macau-2013-02.webp",
+        "alt": "Fountain show at the Wynn",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      },
+      {
+        "src": "assets/macau-2013-03.webp",
+        "alt": "Ferry from Macau to Hong Kong airport",
+        "class": "",
+        "kind": "photo",
+        "visit": "March 2013"
+      }
+    ]
   }
 ]
