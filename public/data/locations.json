@@ -5151,7 +5151,7 @@
         ]
       },
       {
-        "src": "assets/cape-town-2014-01.webp",
+        "src": "assets/capetown-1.webp",
         "alt": "Kites at Bloubergstrand with Table Mountain across the bay",
         "class": "wide",
         "kind": "photo",
@@ -5161,8 +5161,70 @@
         ]
       },
       {
-        "src": "assets/cape-town-2014-02.webp",
+        "src": "assets/capetown-2.webp",
+        "alt": "Kiteboarding at Bloubergstrand",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/capetown-4.webp",
+        "alt": "Table Mountain from the dunes",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/capetown-3.webp",
+        "alt": "Kites in front of Table Mountain",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014",
+        "tags": [
+          "kiteboarding"
+        ]
+      },
+      {
+        "src": "assets/capetown-5.webp",
+        "alt": "Bloubergstrand beach",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-6.webp",
         "alt": "Table Mountain in the yellow frame",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-7.webp",
+        "alt": "The yellow frame at Bloubergstrand",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-9.webp",
+        "alt": "At the Cape of Good Hope",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-8.webp",
+        "alt": "Walking up to Cape Point",
+        "class": "",
+        "kind": "photo",
+        "visit": "February 2014"
+      },
+      {
+        "src": "assets/cape-10.webp",
+        "alt": "Blackburn Ravine trail, Table Mountain National Park",
         "class": "",
         "kind": "photo",
         "visit": "February 2014"
@@ -5233,13 +5295,6 @@
       {
         "src": "assets/cape-town-2014-12.webp",
         "alt": "Ostrich by the road",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-town-2014-13.webp",
-        "alt": "At the Cape of Good Hope",
         "class": "",
         "kind": "photo",
         "visit": "February 2014"
@@ -19331,104 +19386,6 @@
     "updated": "2023-05-23"
   },
   {
-    "slug": "south-africa",
-    "name": "South Africa",
-    "region": "Cape Town and beyond",
-    "kicker": "SOUTH AFRICA",
-    "cover": "assets/capetown-1.webp",
-    "photos": [
-      {
-        "src": "assets/capetown-1.webp",
-        "alt": "Kiteboarding in Cape Town",
-        "class": "wide",
-        "kind": "photo",
-        "tags": [
-          "kiteboarding"
-        ],
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/capetown-2.webp",
-        "alt": "Cape Town kiteboarding",
-        "class": "",
-        "kind": "photo",
-        "tags": [
-          "kiteboarding"
-        ],
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/capetown-3.webp",
-        "alt": "Cape Town coast",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/capetown-4.webp",
-        "alt": "Cape Town kiteboarding",
-        "class": "wide",
-        "kind": "photo",
-        "tags": [
-          "kiteboarding"
-        ],
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/capetown-5.webp",
-        "alt": "Cape Town beach",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-6.webp",
-        "alt": "South Africa archive",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-7.webp",
-        "alt": "South Africa archive",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-8.webp",
-        "alt": "South Africa archive",
-        "class": "wide",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-9.webp",
-        "alt": "South Africa archive",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/cape-10.webp",
-        "alt": "South Africa archive",
-        "class": "",
-        "kind": "photo",
-        "visit": "February 2014"
-      },
-      {
-        "src": "assets/south-africa-extra.webp",
-        "alt": "Tiger at a wildlife sanctuary",
-        "class": "",
-        "kind": "photo",
-        "visit": "August 2013 · KwaZulu-Natal"
-      }
-    ],
-    "flagAsset": "assets/flags/za.png",
-    "countryCode": "ZA",
-    "updated": "2014-02-15"
-  },
-  {
     "slug": "south-padre-island",
     "name": "South Padre Island",
     "region": "United States",
@@ -30825,7 +30782,7 @@
         "visit": "August 2013"
       },
       {
-        "src": "assets/kzn-2013-14.webp",
+        "src": "assets/south-africa-extra.webp",
         "alt": "Tiger up close through the fence",
         "class": "",
         "kind": "photo",
