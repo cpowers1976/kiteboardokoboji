@@ -2056,6 +2056,13 @@
         "class": "wide",
         "kind": "photo",
         "visit": "August 2023"
+      },
+      {
+        "src": "assets/bahrain-05.webp",
+        "alt": "Manama skyline from above Jidhafs",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "August 2023"
       }
     ],
     "flagAsset": "assets/flags/bh.svg",
