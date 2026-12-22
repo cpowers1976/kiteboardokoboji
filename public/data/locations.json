@@ -2033,29 +2033,41 @@
         "src": "assets/bahrain-01.webp",
         "alt": "Industrial facility in Bahrain",
         "class": "wide",
-        "kind": "photo"
+        "kind": "photo",
+        "visit": "August 2023"
       },
       {
-        "src": "assets/bahrain-02.webp",
+        "src": "assets/bahrain-06.webp",
         "alt": "Traditional-style shopping arcade in Bahrain",
         "class": "",
-        "kind": "photo"
+        "kind": "photo",
+        "visit": "August 2023"
       },
       {
         "src": "assets/bahrain-03.webp",
         "alt": "City view across Manama, Bahrain",
         "class": "wide",
-        "kind": "photo"
+        "kind": "photo",
+        "visit": "August 2023"
       },
       {
         "src": "assets/bahrain-04.webp",
         "alt": "Manama skyline and cityscape in Bahrain",
         "class": "wide",
-        "kind": "photo"
+        "kind": "photo",
+        "visit": "August 2023"
+      },
+      {
+        "src": "assets/bahrain-05.webp",
+        "alt": "Manama skyline from above Jidhafs",
+        "class": "wide",
+        "kind": "photo",
+        "visit": "August 2023"
       }
     ],
     "flagAsset": "assets/flags/bh.svg",
-    "countryCode": "BH"
+    "countryCode": "BH",
+    "updated": "2023-08-11"
   },
   {
     "slug": "baja",
