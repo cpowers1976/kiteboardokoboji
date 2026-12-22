@@ -97,10 +97,10 @@ const mapLink = (p, l) => {
     if (visits.length > 1 || visits[0].name) {
       gallery.classList.add('visits');
       gallery.innerHTML = (visits.length > 1
-        ? '<nav class="visit-nav"><span>' + visits.length + (l.home || l.album ? ' SETS' : ' TRIPS') + '</span>' + visits.map(v => '<a href="#' + slugify(v.name) + '">' + esc(v.name) + '</a>').join('') + '</nav>'
+        ? '<nav class="visit-nav"><span>' + visits.length + (l.home || l.album || l.mixed ? ' SETS' : ' TRIPS') + '</span>' + visits.map(v => '<a href="#' + slugify(v.name) + '">' + esc(v.name) + '</a>').join('') + '</nav>'
         : '')
         + visits.map((v, n) => '<section class="visit" id="' + slugify(v.name) + '">'
-          + '<div class="visit-head"><small>' + (l.album ? 'MEMORIES' : l.home ? 'FROM HOME' : n === 0 && visits.length > 1 ? 'LATEST TRIP' : 'TRIP ' + (visits.length - n) + ' OF ' + visits.length) + ' · ' + v.items.length + (v.items.length === 1 ? ' ITEM' : ' ITEMS') + '</small><h2>' + esc(v.name) + '</h2></div>'
+          + '<div class="visit-head"><small>' + (l.album ? 'MEMORIES' : l.mixed ? 'RANDOM' : l.home ? 'FROM HOME' : n === 0 && visits.length > 1 ? 'LATEST TRIP' : 'TRIP ' + (visits.length - n) + ' OF ' + visits.length) + ' · ' + v.items.length + (v.items.length === 1 ? ' ITEM' : ' ITEMS') + '</small><h2>' + esc(v.name) + '</h2></div>'
           + '<div class="gallery-grid">' + v.items.map(([p, i]) => figure(p, i, l)).join('') + '</div></section>').join('');
     } else {
       gallery.innerHTML = l.photos.map((p, i) => figure(p, i, l)).join('');
